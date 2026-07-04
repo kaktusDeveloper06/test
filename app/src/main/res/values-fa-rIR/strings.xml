@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اپ زبان</string>
+    <string name="name">پروفایل کاربری</string>
+    <string name="name_family">نام و نام خانوادگی:</string>
+    <string name="phone">شماره همراه:</string>
+    <string name="email">ایمیل:</string>
+    <string name="date">تاریخ تولد:</string>
+    <string name="gender">جنسیت:</string>
+    <string name="women">زن</string>
+    <string name="man">مرد</string>
+    <string name="text_place_holder">حسام منتظری</string>
+
+</resources>
